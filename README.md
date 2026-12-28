@@ -26,7 +26,7 @@ I'm particularly interested in building reliable, maintainable, and production-r
 ## Tech Stack
 
 ### Programming Languages
-`Python` ` `SQL`
+`Python`  `SQL`
 
 ### Machine Learning & Data Science
 `Scikit-learn` `TensorFlow` `Keras` `CatBoost` `NumPy` `Pandas`
