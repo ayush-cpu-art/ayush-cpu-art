@@ -26,7 +26,7 @@ I'm particularly interested in building reliable, maintainable, and production-r
 ## Tech Stack
 
 ### Programming Languages
-`Python` `C++` `C` `Java` `SQL`
+`Python` ` `SQL`
 
 ### Machine Learning & Data Science
 `Scikit-learn` `TensorFlow` `Keras` `CatBoost` `NumPy` `Pandas`
@@ -34,12 +34,12 @@ I'm particularly interested in building reliable, maintainable, and production-r
 `Machine Learning` `Deep Learning` `NLP` `TF-IDF` `Feature Engineering` `Model Evaluation`
 
 ### Generative AI & LLM Applications
-`RAG` `LangChain` `LangGraph` `Multi-Agent Systems`
+`RAG` `LangChain` `Multi-Agent Systems`
 
 `Embeddings` `Semantic Search` `FastEmbed` `Qdrant` `LLM Applications`
 
-### Backend & Web Development
-`FastAPI` `Flask` `REST APIs` `HTML` `CSS` `JavaScript` `Jinja2`
+### Backend
+`FastAPI` `Flask` `REST APIs`
 
 ### MLOps & Development Tools
 `Docker` `Git` `GitHub` `PyTest` `TensorBoard`
